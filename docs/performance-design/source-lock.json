@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "repositories": {
+    "kuasar-sandbox": {
+      "repository": "https://github.com/changhong94/kuasar-sandbox",
+      "commit": "39fdcee409f28716cb83c54d20d5b0ea26f4422f"
+    },
+    "sandboxer": {
+      "repository": "https://github.com/changhong94/sandboxer",
+      "commit": "3d5628d18aaf8d9994c0262c1a905535bdf0e942"
+    },
+    "orchestrator": {
+      "repository": "https://github.com/changhong94/orchestrator",
+      "commit": "f33771c609895565a17891622cdb65bcbb06c902"
+    },
+    "accelerator": {
+      "repository": "https://github.com/changhong94/accelerator",
+      "commit": "50af8bb941eb7cb537b97c8de43a41951a15e2bc"
+    },
+    "guest-runtime": {
+      "repository": "https://github.com/changhong94/guest-runtime",
+      "commit": "296f7763e1ce5bcc153863f95559aff0a249539d"
+    },
+    "connector": {
+      "repository": "https://github.com/changhong94/connector",
+      "commit": "6b48c8f450dac707b708a08980a463c1d66ff847"
+    },
+    "cloud-hypervisor": {
+      "repository": "https://github.com/changhong94/cloud-hypervisor",
+      "commit": "f1825a2d10afec979aa43be4a255246d9e404a67"
+    }
+  }
+}

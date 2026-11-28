@@ -35,6 +35,7 @@
 
 ## 开发、验证与示例
 
+- [VM 隔离沙箱性能设计：技术总览与架构图](performance-design/README_zh.md)
 - [贡献、源码工作区和构建测试](../CONTRIBUTING_zh.md)
 - [Workbench 环境](../workbench/README_zh.md)
 - [测试组织](../test/README_zh.md)

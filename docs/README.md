@@ -35,6 +35,7 @@ Choose an entry by the task you need to complete. Platform guides retain complet
 
 ## Development, validation and examples
 
+- [VM-isolated sandbox performance design: technical overview and architecture diagrams](performance-design/README.md)
 - [Contribution, source workspace and build/test](../CONTRIBUTING.md)
 - [Workbench environment](../workbench/README.md)
 - [Test organization](../test/README.md)
