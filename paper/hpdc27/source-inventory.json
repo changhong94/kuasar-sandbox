@@ -1,0 +1,47 @@
+{
+  "recorded_date": "2026-12-04",
+  "status": "local inventory, not a frozen artifact or remote deployment audit",
+  "repositories": {
+    "kuasar-sandbox": {
+      "head": "31eb0babe1ecbe540deeca008d51a2d9fbaeb948",
+      "branch": "sandbox_fork_native_staging",
+      "status": "?? paper/README.md\n?? paper/README_zh.md\n?? paper/ablation-results.md\n?? paper/ablation-results_zh.md\n?? paper/ablation-status.json\n?? paper/ack-cpu-108_zh.md\n?? paper/ack-tail-frequency-108_zh.md\n?? paper/async-benefit-and-guest-cost-108_zh.md\n?? paper/async-startup-default-108_zh.md\n?? paper/async-startup-durability-108_zh.md\n?? paper/authenticated-reuse.md\n?? paper/authenticated-reuse_zh.md\n?? paper/calibration-and-read-attribution.md\n?? paper/calibration-and-read-attribution_zh.md\n?? paper/calibration-status.json\n?? paper/catalog-lifecycle-status.json\n?? paper/catalog-lifecycle.md\n?? paper/catalog-lifecycle_zh.md\n?? paper/chunk-boundary-attempt_zh.md\n?? paper/contribution-reassessment.md\n?? paper/contribution-reassessment_zh.md\n?? paper/controlled-startup-durability-108_zh.md\n?? paper/decoded-prefill-108_zh.md\n?? paper/dependency-scope-status.json\n?? paper/dependency-scope.md\n?? paper/dependency-scope_zh.md\n?? paper/erofs-reader-reuse.md\n?? paper/erofs-reader-reuse_zh.md\n?? paper/erofs-reuse-status.json\n?? paper/executor-handoff-and-page-wait-108_zh.md\n?? paper/experiments/\n?? paper/figures/\n?? paper/full-metadata-ablation.md\n?? paper/full-metadata-ablation_zh.md\n?? paper/full-metadata-status.json\n?? paper/guest-ack-tail-diagnostics_zh.md\n?? paper/guest-confirm-tail-108_zh.md\n?? paper/guest-internal-108_zh.md\n?? paper/guest-page-transport-108_zh.md\n?? paper/guest-restore-stages-108_zh.md\n?? paper/guest-switch-108_zh.md\n?? paper/handoff.md\n?? paper/handoff_zh.md\n?? paper/hybrid-delta-thp-correctness_zh.md\n?? paper/image-baseline-local-remote_zh.md\n?? paper/image-baseline-save_zh.md\n?? paper/image-local-remote-api-108_zh.md\n?? paper/image-parent-eager-delta_zh.md\n?? paper/image-parent-eager-followup_zh.md\n?? paper/image-parent-eager-memory-attribution_zh.md\n?? paper/image-parent-hybrid-delta_zh.md\n?? paper/image-parent-snapshot-validation_zh.md\n?? paper/image-startup-alignment-108_zh.md\n?? paper/imagebase-expanded-113_zh.md\n?? paper/live-state-fourway-108_zh.md\n?? paper/local-ready-release-scatter_zh.md\n?? paper/memlink-live-ram-comparison_zh.md\n?? paper/prefill-expiry-108_zh.md\n?? paper/prefill-overlap-108_zh.md\n?? paper/prefill-overlap-clean-108_zh.md\n?? paper/preparation32.md\n?? paper/preparation32_zh.md\n?? paper/presave-residency-validation_zh.md\n?? paper/product-template-api-108_zh.md\n?? paper/python-exec-phases-108_zh.md\n?? paper/python-ready-regression-20261130.md\n?? paper/python-ready-three-rounds_zh.md\n?? paper/ram-tail-recheck.md\n?? paper/ram-tail-recheck_zh.md\n?? paper/ready-bind-stages_zh.md\n?? paper/ready-critical-path_zh.md\n?? paper/ready-full-timeline-113_zh.md\n?? paper/ready-memory-trace_zh.md\n?? paper/ready-page-address-cow-tlb-113_zh.md\n?? paper/ready-page-audit-108_zh.md\n?? paper/ready-path-materials_zh.md\n?? paper/ready-shared-materials_zh.md\n?? paper/references.json\n?? paper/related-work.md\n?? paper/related-work_zh.md\n?? paper/remote-delta-exec-read-optimization_zh.md\n?? paper/remote-page-cost-opt-108_zh.md\n?? paper/remote-template-alias-expanded_zh.md\n?? paper/remote-template-alias_zh.md\n?? paper/remote-template-live-ram-diagnostics_zh.md\n?? paper/remote-template-live-ram_zh.md\n?? paper/research-plan.md\n?? paper/research-plan_zh.md\n?? paper/residency-policy-and-async_zh.md\n?? paper/resto-publication-plan_zh.md\n?? paper/restore-719ms-investigation_zh.md\n?? paper/result-reader-ablation.md\n?? paper/result-reader-ablation_zh.md\n?? paper/result-reader-status.json\n?? paper/slot-bound-lifecycle.md\n?? paper/slot-bound-lifecycle_zh.md\n?? paper/slot-bound-status.json\n?? paper/slots-template-delta-research_zh.md\n?? paper/snapshot-current-108_zh.md\n?? paper/snapshot-local-remote-path-108_zh.md\n?? paper/snapshot-prepared-delta_zh.md\n?? paper/snapshot-template-alignment-108_zh.md\n?? paper/source-audit.json\n?? paper/source-prefill-108_zh.md\n?? paper/staging-integration.md\n?? paper/staging-integration_zh.md\n?? paper/staging-refinement.md\n?? paper/staging-refinement_zh.md\n?? paper/template-delta-opt-108_zh.md\n?? paper/template-residency-related-work_zh.md\n?? paper/verification.json",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sandboxer": {
+      "head": "cc2e1fb0bd5bf528389f3cfbb045b54bd33a512c",
+      "branch": "sandbox_fork_snapshot_materials",
+      "status": "",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "orchestrator": {
+      "head": "b8da277ea57e5f6cc05bbe5e845910ce7e579600",
+      "branch": "sandbox_fork_native_staging",
+      "status": "M internal/taskartifact/prepared_cache.go\n M internal/taskartifact/slot_material.go\n?? internal/taskartifact/claim_trace.go\n?? internal/taskartifact/claim_trace_test.go",
+      "tracked_diff_sha256": "dc2cfcce9d1990d5efee24a0032e69f1b7138b93b8d5dccc781bce6c3012f4f8"
+    },
+    "guest-runtime": {
+      "head": "514f2f83b6bf14e8911abdb80ab95d78bfc15887",
+      "branch": "sandbox_fork_native_staging",
+      "status": "",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "accelerator": {
+      "head": "16afb0f25962719a58d71aeb6e968be393e5d719",
+      "branch": "sandbox_fork_native_staging",
+      "status": "",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "connector": {
+      "head": "6b48c8f450dac707b708a08980a463c1d66ff847",
+      "branch": "sandbox_fork_native_staging",
+      "status": "",
+      "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "cloud-hypervisor": {
+      "head": "bf065e277f460fc4ea7f09dc6ba73a9e27c20320",
+      "branch": "sandbox_fork_native_staging",
+      "status": "M hypervisor/src/kvm/mod.rs\n M vmm/src/memory_manager.rs\n M vmm/src/uffd.rs\n M vmm/src/vm.rs"
+    }
+  }
+}
