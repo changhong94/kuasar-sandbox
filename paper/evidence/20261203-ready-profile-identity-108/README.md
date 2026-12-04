@@ -1,0 +1,1 @@
+本轮三组各50次正式样本；每个块另有3次过渡试跑。stale-profile.json是故意绑定新引用但使用旧范围的负对照，不可用于部署。fixed-profile.json来自该新快照在GuestReady之前的读取。原始日志和二进制保存在108的ready-regression-108工作目录。normal-service-check记录恢复正常环境后的创建、执行、删除验证。

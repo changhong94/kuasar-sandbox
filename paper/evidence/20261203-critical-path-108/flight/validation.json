@@ -1,0 +1,16 @@
+[
+  {
+    "mode": "local",
+    "memory_isolation": true,
+    "file_isolation": true,
+    "peer_delete_survived": true,
+    "captured_state_verified": true
+  },
+  {
+    "mode": "remote",
+    "memory_isolation": true,
+    "file_isolation": true,
+    "peer_delete_survived": true,
+    "captured_state_verified": true
+  }
+]

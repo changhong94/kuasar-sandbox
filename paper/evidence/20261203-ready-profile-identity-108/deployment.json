@@ -1,0 +1,8 @@
+{
+  "host": "108",
+  "binaries": "identity-guard fix retained",
+  "normal_service_environment_restored": true,
+  "conductor_configuration_unchanged": true,
+  "active_test_sandboxes": 0,
+  "other_hosts_touched": false
+}

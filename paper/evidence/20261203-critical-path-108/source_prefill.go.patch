@@ -1,0 +1,26 @@
+--- /home/huawei/codex-work/critical-path-108/source_prefill.go.before	2026-12-03 17:47:20.873946645 -0700
++++ /home/huawei/src/research/kuasar-native-fork/kuasar-sandbox/accelerator/pkg/manifest/fetch/source_prefill.go	2026-12-03 18:01:22.821916915 -0700
+@@ -45,7 +45,11 @@
+ 				}
+ 			}
+ 		}
+-		authenticate := s.verifyContent && os.Getenv("KUASAR_SOURCE_PREFILL_AUTH") == "1"
++		// A configured ciphertext profile authenticates while loading by default.
++		// The proof travels with its immutable lease; no plaintext is prepared.
++		// Explicit zero values retain the original path for controlled comparisons.
++		authenticate := s.verifyContent && os.Getenv("KUASAR_SOURCE_PREFILL_AUTH") != "0"
++		authenticateFlight := authenticate && os.Getenv("KUASAR_SOURCE_FLIGHT_AUTH") != "0"
+ 		ctx, cancel := context.WithCancel(ctx)
+ 		defer cancel()
+ 		var mu sync.Mutex
+@@ -72,8 +76,8 @@
+ 					if skip {
+ 						continue
+ 					}
+-					b, err := s.loadSourceCoalesced(ctx, index, loadOnDemand)
+-					if err == nil && authenticate {
++					b, err := s.loadSourceCoalesced(ctx, index, loadOnDemand, authenticateFlight)
++					if err == nil && authenticate && !sourceBlobVerified(b, s.m.Entries[index].CiphertextHash) {
+ 						b, err = authenticateSourceBlob(b, s.m.Entries[index].CiphertextHash)
+ 					}
+ 					if err == nil {

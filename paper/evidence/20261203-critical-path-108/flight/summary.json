@@ -1,0 +1,80 @@
+{
+  "base": {
+    "api_ms": {
+      "median": 3.6373595,
+      "max": 14.081033
+    },
+    "ready_ms": {
+      "median": 147.36548749999997,
+      "max": 157.448162
+    },
+    "print_ms": {
+      "median": 182.9747165,
+      "max": 196.532124
+    },
+    "durable_ms": {
+      "median": 110.787062,
+      "max": 119.481513
+    },
+    "pss_bytes": {
+      "median": 335681536.0,
+      "max": 343703552
+    },
+    "memory_current_bytes": {
+      "median": 751863808.0,
+      "max": 759504896
+    }
+  },
+  "auth": {
+    "api_ms": {
+      "median": 3.6654035,
+      "max": 14.248505
+    },
+    "ready_ms": {
+      "median": 145.56235600000002,
+      "max": 158.286976
+    },
+    "print_ms": {
+      "median": 181.2551485,
+      "max": 193.710986
+    },
+    "durable_ms": {
+      "median": 108.6053315,
+      "max": 120.054653
+    },
+    "pss_bytes": {
+      "median": 335901184.0,
+      "max": 346101760
+    },
+    "memory_current_bytes": {
+      "median": 752375808.0,
+      "max": 762724352
+    }
+  },
+  "flight": {
+    "api_ms": {
+      "median": 3.6377265,
+      "max": 13.970982
+    },
+    "ready_ms": {
+      "median": 144.1496725,
+      "max": 155.880767
+    },
+    "print_ms": {
+      "median": 180.2321325,
+      "max": 191.338879
+    },
+    "durable_ms": {
+      "median": 107.795943,
+      "max": 118.144085
+    },
+    "pss_bytes": {
+      "median": 336855552.0,
+      "max": 343201792
+    },
+    "memory_current_bytes": {
+      "median": 752758784.0,
+      "max": 758956032
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "historical": {
+    "insert": {
+      "median": 1.0123380000000002,
+      "max": 13.42502
+    },
+    "json_encode": {
+      "median": 0.040895,
+      "max": 0.716194
+    },
+    "create_temp": {
+      "median": 0.03294,
+      "max": 0.055552
+    },
+    "write": {
+      "median": 0.008383,
+      "max": 0.07909
+    },
+    "file_sync_close": {
+      "median": 2.2815624999999997,
+      "max": 4.819482
+    },
+    "open_dir_rename": {
+      "median": 0.034128000000000006,
+      "max": 1.016579
+    },
+    "dir_sync": {
+      "median": 1.169979,
+      "max": 6.773882
+    },
+    "commit_running": {
+      "median": 1.4047185,
+      "max": 25.776545
+    },
+    "disk_remaining_at_kvm": {
+      "median": 0.0,
+      "max": 0
+    },
+    "kvm_to_connect": {
+      "median": 0.4593305000000001,
+      "max": 7.336221999999999
+    },
+    "guest_dial": {
+      "median": 44.6964685,
+      "max": 56.495617
+    },
+    "guest_ack": {
+      "median": 44.116934000000015,
+      "max": 54.473963999999995
+    },
+    "publish_to_exec": {
+      "median": 0.5287620000000004,
+      "max": 0.8560279999999807
+    },
+    "exec_to_ready": {
+      "median": 27.10160550000002,
+      "max": 30.669945000000013
+    },
+    "ready_to_print": {
+      "median": 32.63798049999998,
+      "max": 34.70400999999998
+    },
+    "disk_unfinished_at_kvm_count": 0,
+    "exec_before_commit_end": 50
+  },
+  "stale": {
+    "insert": {
+      "median": 0.9819165000000001,
+      "max": 17.133701
+    },
+    "json_encode": {
+      "median": 0.049883,
+      "max": 0.256014
+    },
+    "create_temp": {
+      "median": 0.035475,
+      "max": 0.167725
+    },
+    "write": {
+      "median": 0.008725,
+      "max": 2.108909
+    },
+    "file_sync_close": {
+      "median": 2.042821,
+      "max": 7.587664
+    },
+    "open_dir_rename": {
+      "median": 0.0343435,
+      "max": 0.113861
+    },
+    "dir_sync": {
+      "median": 1.1468805,
+      "max": 5.298404
+    },
+    "commit_running": {
+      "median": 1.4653725,
+      "max": 25.864345
+    },
+    "disk_remaining_at_kvm": {
+      "median": 0.0,
+      "max": 0
+    },
+    "kvm_to_connect": {
+      "median": 0.29705399999999926,
+      "max": 0.6105890000000045
+    },
+    "guest_dial": {
+      "median": 26.8931345,
+      "max": 33.70558400000001
+    },
+    "guest_ack": {
+      "median": 91.58752149999998,
+      "max": 101.82936
+    },
+    "publish_to_exec": {
+      "median": 0.4696879999999908,
+      "max": 1.0060609999999883
+    },
+    "exec_to_ready": {
+      "median": 35.31425300000001,
+      "max": 38.231483999999995
+    },
+    "ready_to_print": {
+      "median": 37.953671000000014,
+      "max": 41.80777699999999
+    },
+    "disk_unfinished_at_kvm_count": 0,
+    "exec_before_commit_end": 50
+  },
+  "fixed": {
+    "insert": {
+      "median": 1.001605,
+      "max": 1.753617
+    },
+    "json_encode": {
+      "median": 0.042162,
+      "max": 0.094023
+    },
+    "create_temp": {
+      "median": 0.032577999999999996,
+      "max": 0.746492
+    },
+    "write": {
+      "median": 0.0087255,
+      "max": 0.017676
+    },
+    "file_sync_close": {
+      "median": 2.1894625000000003,
+      "max": 6.79228
+    },
+    "open_dir_rename": {
+      "median": 0.03495,
+      "max": 0.693947
+    },
+    "dir_sync": {
+      "median": 1.0813355,
+      "max": 2.420397
+    },
+    "commit_running": {
+      "median": 1.082438,
+      "max": 2.177698
+    },
+    "disk_remaining_at_kvm": {
+      "median": 0.0,
+      "max": 0
+    },
+    "kvm_to_connect": {
+      "median": 0.45321249999999935,
+      "max": 1.7713839999999976
+    },
+    "guest_dial": {
+      "median": 21.910262999999997,
+      "max": 32.559225000000005
+    },
+    "guest_ack": {
+      "median": 51.903261,
+      "max": 61.18877699999999
+    },
+    "publish_to_exec": {
+      "median": 0.5893009999999919,
+      "max": 1.266491000000002
+    },
+    "exec_to_ready": {
+      "median": 39.3013325,
+      "max": 47.21199
+    },
+    "ready_to_print": {
+      "median": 38.57725749999999,
+      "max": 41.10844
+    },
+    "disk_unfinished_at_kvm_count": 0,
+    "exec_before_commit_end": 49
+  }
+}

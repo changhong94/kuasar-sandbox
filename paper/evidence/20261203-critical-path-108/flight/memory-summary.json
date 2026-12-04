@@ -1,0 +1,56 @@
+{
+  "base": {
+    "pre_total_mib": {
+      "median": 580.138671875,
+      "max": 588.7265625
+    },
+    "increment_mib": {
+      "median": 136.19140625,
+      "max": 144.58984375
+    },
+    "pss_mib": {
+      "median": 320.130859375,
+      "max": 327.78125
+    },
+    "total_mib": {
+      "median": 717.033203125,
+      "max": 724.3203125
+    }
+  },
+  "auth": {
+    "pre_total_mib": {
+      "median": 581.1953125,
+      "max": 588.61328125
+    },
+    "increment_mib": {
+      "median": 135.92578125,
+      "max": 144.8671875
+    },
+    "pss_mib": {
+      "median": 320.34033203125,
+      "max": 330.068359375
+    },
+    "total_mib": {
+      "median": 717.521484375,
+      "max": 727.390625
+    }
+  },
+  "flight": {
+    "pre_total_mib": {
+      "median": 581.3125,
+      "max": 588.546875
+    },
+    "increment_mib": {
+      "median": 136.23046875,
+      "max": 141.9609375
+    },
+    "pss_mib": {
+      "median": 321.25048828125,
+      "max": 327.302734375
+    },
+    "total_mib": {
+      "median": 717.88671875,
+      "max": 723.796875
+    }
+  }
+}

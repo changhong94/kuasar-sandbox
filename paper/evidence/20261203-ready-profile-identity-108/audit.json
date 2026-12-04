@@ -1,0 +1,64 @@
+{
+  "verified_samples": 150,
+  "budget_bytes": 33554432,
+  "release_delay_ms": 1000,
+  "groups": {
+    "historical": {
+      "count": 50,
+      "prefill_bytes": {
+        "median": 4206811.0,
+        "max": 4228305
+      },
+      "prefill_ms": {
+        "median": 52.5379075,
+        "max": 65.702423
+      },
+      "pre_total_mib": {
+        "median": 597.685546875,
+        "max": 607.0
+      },
+      "increment_total_mib": {
+        "median": 137.248046875,
+        "max": 146.1171875
+      }
+    },
+    "stale": {
+      "count": 50,
+      "prefill_bytes": {
+        "median": 2816684.0,
+        "max": 2816684
+      },
+      "prefill_ms": {
+        "median": 26.328145999999997,
+        "max": 38.629689
+      },
+      "pre_total_mib": {
+        "median": 596.98046875,
+        "max": 601.5
+      },
+      "increment_total_mib": {
+        "median": 136.861328125,
+        "max": 141.15625
+      }
+    },
+    "fixed": {
+      "count": 50,
+      "prefill_bytes": {
+        "median": 3793217.0,
+        "max": 3819038
+      },
+      "prefill_ms": {
+        "median": 42.2022535,
+        "max": 54.583093
+      },
+      "pre_total_mib": {
+        "median": 598.884765625,
+        "max": 605.9921875
+      },
+      "increment_total_mib": {
+        "median": 136.255859375,
+        "max": 144.765625
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+--- /home/huawei/codex-work/ready-regression-108/restore.go.before	2026-12-03 17:26:03.168991761 -0700
++++ /home/huawei/src/research/kuasar-native-fork/kuasar-sandbox/sandboxer/pkg/restore/restore.go	2026-12-03 17:26:03.182991760 -0700
+@@ -316,6 +316,10 @@
+ 	}()
+ 	prefillMode := os.Getenv("KUASAR_SOURCE_PREFILL_OVERLAP")
+ 	sourceLogID := opts.SandboxID
++	sourcePrefillRef := opts.SnapshotRef
++	if sourcePrefillRef == "" && opts.SnapshotManifestKey != "" {
++		sourcePrefillRef = "manifest://" + opts.SnapshotManifestKey
++	}
+ 	startEarlySource := func() error {
+ 		if _, local := root.stream.(*artifact.OpenedFile); local {
+ 			return nil
+@@ -331,7 +335,7 @@
+ 		var startErr error
+ 		sourcePrefill, startErr = startSourcePrefillTask(ctx, root.stream, func(format string, args ...any) {
+ 			log.Printf("[sandbox-ctl run --restore sid="+sourceLogID+"] "+format, args...)
+-		})
++		}, sourcePrefillRef)
+ 		return startErr
+ 	}
+ 	var sandboxSource *openedSandboxSource
+@@ -912,7 +916,7 @@
+ 			}
+ 		}
+ 		if sourcePrefill == nil {
+-			sourcePrefill, err = startSourcePrefillTask(ctx, root.stream, logf)
++			sourcePrefill, err = startSourcePrefillTask(ctx, root.stream, logf, sourcePrefillRef)
+ 			if err != nil {
+ 				return -1, err
+ 			}

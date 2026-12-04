@@ -1,0 +1,61 @@
+{
+  "historical": {
+    "sr-01a23e2a-51f9-7b43-b3bc-0fc446381194": {
+      "requests": 552,
+      "covered": 479,
+      "coverage_percent": 86.77536231884058
+    },
+    "sr-01a23e2a-5222-7a52-bd86-d348bcb91b45": {
+      "requests": 545,
+      "covered": 475,
+      "coverage_percent": 87.1559633027523
+    },
+    "sr-01a23e2a-dc15-737a-b449-11940f5c11d1": {
+      "requests": 546,
+      "covered": 473,
+      "coverage_percent": 86.63003663003663
+    },
+    "sr-01a23e2a-ddb2-7bfd-afc1-0586ffdb7494": {
+      "requests": 551,
+      "covered": 477,
+      "coverage_percent": 86.56987295825772
+    },
+    "sr-01a23e2a-df40-7820-b3d9-8efd747a9e7c": {
+      "requests": 545,
+      "covered": 473,
+      "coverage_percent": 86.78899082568807
+    },
+    "sr-01a23e2a-e0d5-7005-b8ae-bc2779a56653": {
+      "requests": 545,
+      "covered": 475,
+      "coverage_percent": 87.1559633027523
+    },
+    "sr-01a23e2a-e26d-7736-85d8-f0f30836e5a4": {
+      "requests": 546,
+      "covered": 476,
+      "coverage_percent": 87.17948717948718
+    }
+  },
+  "new": {
+    "sr-01a23e56-cc62-7ea4-a95b-fdbf6493743a": {
+      "requests": 520,
+      "covered": 119,
+      "coverage_percent": 22.884615384615383
+    },
+    "sr-01a23e56-cc8e-7efd-8d40-533c85bd660e": {
+      "requests": 512,
+      "covered": 121,
+      "coverage_percent": 23.6328125
+    },
+    "sr-01a23e57-56ba-7f04-be12-eaeb0532e7fb": {
+      "requests": 511,
+      "covered": 119,
+      "coverage_percent": 23.28767123287671
+    },
+    "sr-01a23e57-58d6-73c8-ad5f-bfac6ff55966": {
+      "requests": 511,
+      "covered": 122,
+      "coverage_percent": 23.874755381604697
+    }
+  }
+}

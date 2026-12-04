@@ -1,0 +1,45 @@
+--- /home/huawei/codex-work/critical-path-108/source_flight.go.before	2026-12-03 17:47:20.873946645 -0700
++++ /home/huawei/src/research/kuasar-native-fork/kuasar-sandbox/accelerator/pkg/manifest/fetch/source_flight.go	2026-12-03 17:51:49.009937177 -0700
+@@ -6,15 +6,16 @@
+ )
+ 
+ type sourceFlight struct {
+-	done chan struct{}
+-	refs int
+-	blob cache.Blob
+-	err  error
++	done   chan struct{}
++	refs   int
++	blob   cache.Blob
++	err    error
++	verify bool
+ }
+ 
+ // Each waiting caller receives its own Blob reference. No transport read runs
+ // under the mutex; the shared reference is released after all waiters return.
+-func (s *manifestStream) loadSourceCoalesced(ctx context.Context, i uint64, kind loadKind) (cache.Blob, error) {
++func (s *manifestStream) loadSourceCoalesced(ctx context.Context, i uint64, kind loadKind, authenticate ...bool) (cache.Blob, error) {
+ 	s.prefillMu.Lock()
+ 	if s.sourceFlights == nil {
+ 		s.sourceFlights = make(map[uint64]*sourceFlight)
+@@ -22,13 +23,19 @@
+ 	f := s.sourceFlights[i]
+ 	leader := f == nil
+ 	if leader {
+-		f = &sourceFlight{done: make(chan struct{})}
++		f = &sourceFlight{done: make(chan struct{}), verify: len(authenticate) == 1 && authenticate[0] && s.verifyContent}
+ 		s.sourceFlights[i] = f
+ 	}
+ 	f.refs++
+ 	s.prefillMu.Unlock()
+ 	if leader {
+ 		f.blob, f.err = s.loadChunkRaw(ctx, i, kind)
++		// Authenticate before waking waiters. Publishing a raw blob first
++		// lets simultaneous prefill and demand hash the same lease twice.
++		// No mutex spans I/O/hash; no extra ciphertext or plaintext is retained.
++		if f.err == nil && f.blob != nil && f.verify {
++			f.blob, f.err = authenticateSourceBlob(f.blob, s.m.Entries[i].CiphertextHash)
++		}
+ 		close(f.done)
+ 	}
+ 	select {

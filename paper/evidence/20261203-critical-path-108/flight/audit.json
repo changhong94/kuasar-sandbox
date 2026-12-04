@@ -1,0 +1,64 @@
+{
+  "verified_samples": 150,
+  "budget_bytes": 33554432,
+  "release_delay_ms": 1000,
+  "groups": {
+    "base": {
+      "count": 50,
+      "prefill_bytes": {
+        "median": 3795543.0,
+        "max": 3819038
+      },
+      "prefill_ms": {
+        "median": 34.460764999999995,
+        "max": 41.060286
+      },
+      "pre_total_mib": {
+        "median": 580.138671875,
+        "max": 588.7265625
+      },
+      "increment_total_mib": {
+        "median": 136.19140625,
+        "max": 144.58984375
+      }
+    },
+    "auth": {
+      "count": 50,
+      "prefill_bytes": {
+        "median": 3793217.0,
+        "max": 3819038
+      },
+      "prefill_ms": {
+        "median": 40.0865005,
+        "max": 48.549819
+      },
+      "pre_total_mib": {
+        "median": 581.1953125,
+        "max": 588.61328125
+      },
+      "increment_total_mib": {
+        "median": 135.92578125,
+        "max": 144.8671875
+      }
+    },
+    "flight": {
+      "count": 50,
+      "prefill_bytes": {
+        "median": 3793217.0,
+        "max": 3819038
+      },
+      "prefill_ms": {
+        "median": 38.268468,
+        "max": 48.616253
+      },
+      "pre_total_mib": {
+        "median": 581.3125,
+        "max": 588.546875
+      },
+      "increment_total_mib": {
+        "median": 136.23046875,
+        "max": 141.9609375
+      }
+    }
+  }
+}

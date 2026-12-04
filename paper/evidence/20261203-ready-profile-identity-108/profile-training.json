@@ -1,0 +1,11 @@
+{
+  "sid": "sr-01a23e75-d54e-7ac1-a398-e7627446173b",
+  "snapshot_ref": "manifest://7c5fbeb87c9455a2b3b7e6f4fee438622bca984bc5de60dfb74998dda1d78e39",
+  "cutoff": "host_guest_ready_before_first_exec",
+  "cutoff_ns": 1796344250282065286,
+  "total_ms": 247.307476,
+  "range_bytes": 12353536,
+  "ranges": 506,
+  "guest_command": "printf 'PROFILE_READY\\n'",
+  "python_executed": false
+}

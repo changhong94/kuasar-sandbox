@@ -1,0 +1,38 @@
+{
+  "sr-01a23e82-01ee-7022-bafe-28cdc2fec68e": {
+    "get": 14491222,
+    "verify": 7890066,
+    "decode": 8166315,
+    "count": 509
+  },
+  "sr-01a23e82-0213-7308-aa3d-c79d0d62c0ea": {
+    "get": 16071009,
+    "verify": 8152490,
+    "decode": 7589485,
+    "count": 505
+  },
+  "sr-01a23e82-8c37-786c-992a-69c1e83bead7": {
+    "get": 14728903,
+    "verify": 7333399,
+    "decode": 7689104,
+    "count": 508
+  },
+  "sr-01a23e82-8dbd-7dba-b359-8480566ca24c": {
+    "get": 13517111,
+    "verify": 7759509,
+    "decode": 7958946,
+    "count": 505
+  },
+  "sr-01a23e82-8f4a-74f9-817a-52a8e3d31c5a": {
+    "get": 9404803,
+    "verify": 7449479,
+    "decode": 8701751,
+    "count": 502
+  },
+  "sr-01a23e82-90d9-7ac3-9fdf-6cfe6b57e557": {
+    "get": 10773170,
+    "verify": 7653860,
+    "decode": 7922708,
+    "count": 507
+  }
+}

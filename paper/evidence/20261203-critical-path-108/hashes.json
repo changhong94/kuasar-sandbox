@@ -1,0 +1,9 @@
+{
+  "scope": "final default-enabled build used for final correctness validation; formal comparisons used explicit 0/1 switches before default selection",
+  "sha256": {
+    "node-ctl": "d03b9f4cafa43b261985d9420152911949a504d3854e372831d62892025f1831",
+    "sandbox-ctl": "fc560bdbeb67d79d400fc470f22ca3092817af72f69498606cab0b18b32ffab5",
+    "profile.json": "5fb36bfab41059590edd56b046adb77db43d36ec0c3533d80207bb117847e39f",
+    "snapshots.json": "2df2d470c0e07e8171bc25e912597937db52e38f9afae78f59d3d66ce440fd08"
+  }
+}

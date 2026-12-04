@@ -1,0 +1,80 @@
+{
+  "historical": {
+    "api_ms": {
+      "median": 3.884954,
+      "max": 16.22976
+    },
+    "ready_ms": {
+      "median": 166.52053999999998,
+      "max": 182.556338
+    },
+    "print_ms": {
+      "median": 199.11330049999998,
+      "max": 216.30739
+    },
+    "durable_ms": {
+      "median": 141.73379849999998,
+      "max": 174.313862
+    },
+    "pss_bytes": {
+      "median": 339627008.0,
+      "max": 349694976
+    },
+    "memory_current_bytes": {
+      "median": 770506752.0,
+      "max": 780750848
+    }
+  },
+  "stale": {
+    "api_ms": {
+      "median": 3.7550605,
+      "max": 20.220991
+    },
+    "ready_ms": {
+      "median": 201.781272,
+      "max": 221.312591
+    },
+    "print_ms": {
+      "median": 239.706182,
+      "max": 259.369422
+    },
+    "durable_ms": {
+      "median": 168.9016685,
+      "max": 199.463647
+    },
+    "pss_bytes": {
+      "median": 338829824.0,
+      "max": 343557120
+    },
+    "memory_current_bytes": {
+      "median": 769550336.0,
+      "max": 774676480
+    }
+  },
+  "fixed": {
+    "api_ms": {
+      "median": 3.7378445,
+      "max": 14.506072
+    },
+    "ready_ms": {
+      "median": 161.7266055,
+      "max": 180.142189
+    },
+    "print_ms": {
+      "median": 200.363838,
+      "max": 218.115976
+    },
+    "durable_ms": {
+      "median": 123.0702655,
+      "max": 140.657041
+    },
+    "pss_bytes": {
+      "median": 339757056.0,
+      "max": 347040768
+    },
+    "memory_current_bytes": {
+      "median": 771168256.0,
+      "max": 778452992
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "local": {
+    "template": {
+      "templateID": "e2b-snp-ZmlsZTovL2VlMDNmNDE4ZDUzZDMwODcyMjg4ZmE4ZjMyNzc0MDQxZmQ2ZmZiNzkzMTRkYzJiZjk5NjdmZWIwNmQ2ODhhNTYuc25hcHNob3RAaG1hYzplZTAzZjQxOGQ1M2QzMDg3MjI4OGZhOGYzMjc3NDA0MWZkNmZmYjc5MzE0ZGMyYmY5OTY3ZmViMDZkNjg4YTU2QGxvY2F0aW9uOnNyLTAxYTIzYWRiLWZkMTgtN2JmYi1iODdmLWEwZTA0NWEyZmU3OQ",
+      "metadata": {
+        "kuasar-sandbox.restore": "{\"fork_identity\": true}"
+      }
+    },
+    "state": "pid=102 bytes=16777216 generation=0 bad=0",
+    "digest": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58",
+    "save_publish_ms": 667.5100461579859,
+    "prepare_ms": 975.4508002661169
+  },
+  "remote": {
+    "template": {
+      "templateID": "e2b-snp-bWFuaWZlc3Q6Ly85NTBmMjdhNDg3MWQ1MmE0ZmQyNTVkZTU5ZTYwNjhkZmFkMGNiZjQyOWRiM2JhYzA0ZTFkYzRlMWFjMjczMDMw",
+      "metadata": {
+        "kuasar-sandbox.restore": "{\"fork_identity\": true}"
+      }
+    },
+    "state": "pid=102 bytes=16777216 generation=0 bad=0",
+    "digest": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58",
+    "publish_ms": 1729.1706642135978,
+    "same_captured_state_as_local": true
+  }
+}
