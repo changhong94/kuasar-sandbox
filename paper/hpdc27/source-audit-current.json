@@ -1,0 +1,27 @@
+{
+  "accelerator": {
+    "head": "16afb0f25962719a58d71aeb6e968be393e5d719",
+    "tracked_status": "",
+    "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "sandboxer": {
+    "head": "cc2e1fb0bd5bf528389f3cfbb045b54bd33a512c",
+    "tracked_status": "",
+    "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "guest-runtime": {
+    "head": "514f2f83b6bf14e8911abdb80ab95d78bfc15887",
+    "tracked_status": "",
+    "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "orchestrator": {
+    "head": "b8da277ea57e5f6cc05bbe5e845910ce7e579600",
+    "tracked_status": " M internal/taskartifact/prepared_cache.go\n M internal/taskartifact/slot_material.go\n",
+    "diff_sha256": "dc2cfcce9d1990d5efee24a0032e69f1b7138b93b8d5dccc781bce6c3012f4f8"
+  },
+  "connector": {
+    "head": "6b48c8f450dac707b708a08980a463c1d66ff847",
+    "tracked_status": "",
+    "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
